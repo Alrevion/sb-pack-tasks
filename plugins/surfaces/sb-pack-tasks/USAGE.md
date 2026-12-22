@@ -1,20 +1,20 @@
 # sb-pack-tasks
 
-Содержит правила и Markdown-шаблоны для работы с обязательствами `commitment`: открытые задачи, ближайшие к сроку (7 дней), просроченные и группировка по доменам.
+Rules and Markdown templates for working with `commitment` atoms: open tasks, tasks due soon (7 days), overdue tasks, and grouping by domain.
 
-## Правила
+## Rules
 
-- Open — все `commitment`, которые ещё не закрыты.
-- Due soon — открытые обязательства с `due` от сегодняшнего дня до следующей недели.
-- Overdue — открытые обязательства с `due` раньше сегодняшнего дня.
-- Группируйте проекции по `domain`, затем по `due`; не считайте проекцию доказательством или новым атомом.
+- Open: all `commitment` atoms that are not closed.
+- Due soon: open commitments with `due` from today through the next 7 days.
+- Overdue: open commitments with `due` before today.
+- Group projections by `domain`, then by `due`; do not treat a projection as evidence or a new atom.
 
-## Файлы
+## Files
 
-- `plugins/surfaces/sb-pack-tasks/` — манифест и правила плагина;
-- `surfaces/sb-pack-tasks/open.md` — все открытые обязательства;
-- `surfaces/sb-pack-tasks/due-soon.md` — обязательства со сроком до 7 дней;
-- `surfaces/sb-pack-tasks/overdue.md` — просроченные обязательства;
-- `surfaces/sb-pack-tasks/by-domain.md` — сводка по доменам.
+- `plugins/surfaces/sb-pack-tasks/` — plugin manifest and rules;
+- `surfaces/sb-pack-tasks/open.md` — all open commitments;
+- `surfaces/sb-pack-tasks/due-soon.md` — commitments due within 7 days;
+- `surfaces/sb-pack-tasks/overdue.md` — overdue commitments;
+- `surfaces/sb-pack-tasks/by-domain.md` — summary grouped by domain.
 
-Пак декларативный: без исполняемого кода. Шаблоны и правила используются пользователем или агентом; автоматических записей в `memory/` нет.
+This is a declarative pack with no executable code. Users or agents apply the templates and rules; there are no automatic writes to `memory/`.

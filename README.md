@@ -1,20 +1,20 @@
 # sb-pack-tasks
 
-Содержит правила и Markdown-шаблоны для работы с обязательствами `commitment`: открытые задачи, ближайшие к сроку (7 дней), просроченные и группировка по доменам.
+Rules and Markdown templates for working with `commitment` atoms: open tasks, tasks due soon (7 days), overdue tasks, and grouping by domain.
 
-Это декларативный SBP-пак, а не отдельный Obsidian-плагин или автоматический task manager. Шаблоны заполняет пользователь или агент; исходные атомы не изменяются.
+This is a declarative SBP pack, not a standalone Obsidian plugin or an automatic task manager. A user or agent fills in the templates; source atoms are not modified.
 
-## Что установится
+## What gets installed
 
-- `plugins/surfaces/sb-pack-tasks/` — манифест и правила плагина;
-- `surfaces/sb-pack-tasks/open.md` — все открытые обязательства;
-- `surfaces/sb-pack-tasks/due-soon.md` — обязательства со сроком до 7 дней;
-- `surfaces/sb-pack-tasks/overdue.md` — просроченные обязательства;
-- `surfaces/sb-pack-tasks/by-domain.md` — сводка по доменам.
+- `plugins/surfaces/sb-pack-tasks/` — plugin manifest and rules;
+- `surfaces/sb-pack-tasks/open.md` — all open commitments;
+- `surfaces/sb-pack-tasks/due-soon.md` — commitments due within 7 days;
+- `surfaces/sb-pack-tasks/overdue.md` — overdue commitments;
+- `surfaces/sb-pack-tasks/by-domain.md` — summary grouped by domain.
 
-## Установка
+## Installation
 
-Из официального реестра SBP:
+From the official SBP registry:
 
 ```bash
 sb install alrevion/sb-pack-tasks /path/to/vault
@@ -22,31 +22,31 @@ sb check /path/to/vault
 sb doctor /path/to/vault
 ```
 
-Можно установить локальный каталог вместо реестра:
+You can also install a local directory instead of the registry:
 
 ```bash
 sb install /path/to/sb-pack-tasks /path/to/vault
 ```
 
-Release-архив также поддерживается через `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
+A release archive is also supported through `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
 
-## Как пользоваться
+## Usage
 
-1. Установите пак и проверьте vault командами ниже.
-2. Откройте нужный Markdown-шаблон или попросите агента: «Покажи открытые обязательства по доменам, ближайшие к сроку и просроченные. Не создавай и не изменяй атомы».
-3. Для поиска по содержимому используйте `sb search`; проекции являются представлениями, а не новыми атомами.
+1. Install the pack and validate the vault with the commands above.
+2. Open the relevant Markdown template, or ask an agent: “Show open commitments grouped by domain, tasks due soon, and overdue tasks. Do not create or modify atoms.”
+3. Use `sb search` for content search. Projections are views, not new atoms.
 
-Подробные правила и поля шаблонов: `plugins/**/USAGE.md`.
+Detailed rules and template fields: `plugins/**/USAGE.md`.
 
-## Важно
+## Important
 
-- Open — все `commitment`, которые ещё не закрыты.
-- Due soon — открытые обязательства с `due` от сегодняшнего дня до следующей недели.
-- Overdue — открытые обязательства с `due` раньше сегодняшнего дня.
-- Группируйте проекции по `domain`, затем по `due`; не считайте проекцию доказательством или новым атомом.
+- Open: all `commitment` atoms that are not closed.
+- Due soon: open commitments with `due` from today through the next 7 days.
+- Overdue: open commitments with `due` before today.
+- Group projections by `domain`, then by `due`; do not treat a projection as evidence or a new atom.
 
-## Лицензия
+## License
 
 PolyForm Noncommercial License 1.0.0. Required Notice: Copyright (c) 2026 Alrevion
-(https://alrevion.com). Коммерческая лицензия: `COMMERCIAL-LICENSE.md`
+(https://alrevion.com). Commercial licensing: see `COMMERCIAL-LICENSE.md`
 (`team@alrevion.com`).
