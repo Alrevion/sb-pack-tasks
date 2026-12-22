@@ -1,0 +1,8 @@
+{
+  "pack": "sb-pack-tasks",
+  "version": "0.1.1",
+  "installs": [
+    "plugins/surfaces/sb-pack-tasks",
+    "surfaces/sb-pack-tasks"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "sb-pack-tasks",
+  "type": "surface",
+  "version": "0.1.1",
+  "core": ">=0.4 <0.5",
+  "description": "Markdown-представления открытых, ближайших и просроченных обязательств commitment по доменам; без автоматических записей.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open"
+}
